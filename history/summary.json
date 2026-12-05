@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 317,
-    "timeDay": 181,
-    "timeWeek": 220,
-    "timeMonth": 273,
-    "timeYear": 304,
+    "time": 316,
+    "timeDay": 216,
+    "timeWeek": 233,
+    "timeMonth": 266,
+    "timeYear": 302,
     "dailyMinutesDown": {
       "2025-12-24": 12
     }
@@ -24,22 +24,23 @@
     "url": "$SITE_3F7BCC21BCFB5A34E6A31FDA6502FBB005CC07894A23253D274667EAD237B9F7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "b-b",
-    "status": "up",
+    "status": "down",
     "uptime": "99.87%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.78%",
     "uptimeYear": "99.98%",
     "time": 752,
-    "timeDay": 553,
-    "timeWeek": 592,
-    "timeMonth": 2331,
-    "timeYear": 793,
+    "timeDay": 503,
+    "timeWeek": 571,
+    "timeMonth": 2325,
+    "timeYear": 792,
     "dailyMinutesDown": {
       "2026-11-21": 8,
       "2026-11-23": 9,
       "2026-11-24": 9,
-      "2026-11-26": 71
+      "2026-11-26": 71,
+      "2026-12-05": 0
     }
   },
   {
@@ -47,17 +48,17 @@
     "url": "$SITE_C974383D9693E35D92F1F53E2E987960CAA616CA22CCD7D5A79C120EE45C1E3C",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "c-c",
-    "status": "up",
+    "status": "down",
     "uptime": "99.27%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "73.42%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "87.05%",
     "uptimeMonth": "88.46%",
     "uptimeYear": "99.04%",
-    "time": 7000,
-    "timeDay": 2774,
-    "timeWeek": 4921,
-    "timeMonth": 8960,
-    "timeYear": 7275,
+    "time": 6990,
+    "timeDay": 4480,
+    "timeWeek": 5184,
+    "timeMonth": 8851,
+    "timeYear": 7266,
     "dailyMinutesDown": {
       "2026-11-13": 5,
       "2026-11-15": 6,
@@ -69,7 +70,8 @@
       "2026-11-29": 1264,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
-      "2026-11-26": 831
+      "2026-11-26": 831,
+      "2026-12-05": 0
     }
   }
 ]
